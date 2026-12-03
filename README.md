@@ -42,3 +42,7 @@ No API keys are stored in this repository. Each tool reads its own credentials f
 ## Notes
 
 Prices and limits in the engine files are observations from late 2026 and will change. Always take the price from a live quote.
+
+## License
+
+MIT. See `LICENSE`.
