@@ -4,6 +4,18 @@ An agent skill and standard operating procedure for making long, soap-style AI v
 
 The procedure does not depend on one video model. The steps, rules and approvals stay the same; only one "engine" file changes when you switch model.
 
+## See it work
+
+<p align="center">
+  <a href="assets/demo.mp4?raw=1">
+    <img src="assets/demo.gif" alt="Animated walkthrough: plan the clips and the cost, lock the continuity board, generate and check every clip with a swappable engine, then edit, subtitle inside the 4:5 safezone and deliver one file per hook" width="100%" />
+  </a>
+</p>
+
+<p align="center"><sub>Synthetic example, real workflow. Click the animation for the higher-quality MP4.</sub></p>
+
+The walkthrough shows the order of work: every scene is planned and quoted first, the board is approved before any video is made, each clip is checked against the script, and the final edit is delivered once per hook, with and without subtitles.
+
 ## What is in here
 
 | Path | What it is |
