@@ -1,0 +1,44 @@
+# drama-ad
+
+An agent skill and standard operating procedure for making long, soap-style AI video ads: fictional scenes with spoken dialogue, 9:16, 1 to 8 minutes, delivered with several hooks and with or without burned-in subtitles.
+
+The procedure does not depend on one video model. The steps, rules and approvals stay the same; only one "engine" file changes when you switch model.
+
+## What is in here
+
+| Path | What it is |
+|---|---|
+| `SKILL.md` | Entry file for agents that load skills (Claude Code and compatible tools) |
+| `SOP.md` | The procedure: brief, hard rules, order of work, edit, subtitles, hooks, delivery, budget |
+| `engines/native-dialogue.md` | The video model speaks the lines itself (tested with Magi2) |
+| `engines/black-screen.md` | TTS audio on a black video, a video-edit model films the mouths (tested with Seedance 2.5 and Fish Audio) |
+| `scripts/native/` | Planning, stills, clips, cutting and subtitles for the native dialogue engine |
+| `scripts/` | Audio preparation, clip generation, lipsync measurement and assembly for the black screen engine |
+| `examples/` | File formats for the black screen scripts |
+
+## Install
+
+Copy or clone this folder into the skills directory of your agent, for example:
+
+```bash
+git clone <this repository> ~/.claude/skills/drama-ad
+```
+
+Then ask the agent to make a drama ad, or point any LLM agent that can run shell commands at `SOP.md`.
+
+## Requirements
+
+- `python3`, `ffmpeg`, `ffprobe`
+- A speech-to-text tool with word timestamps (the scripts call the `whisper` executable)
+- A video model and an image model. The scripts call the `higgsfield` CLI; set `VIDEO_MODEL` and `IMAGE_MODEL` to use other models on it, or adapt the two generation wrappers for another provider
+- For the black screen engine: any TTS that returns audio files, and `uv` for the mouth-tracking scripts
+
+No API keys are stored in this repository. Each tool reads its own credentials from its own login or environment.
+
+## Switching to another model
+
+`SOP.md` section 4 has a five-question acceptance test on one short test clip. Its result tells you which engine to use; record the model's price and limits at the top of that engine file.
+
+## Notes
+
+Prices and limits in the engine files are observations from late 2026 and will change. Always take the price from a live quote.

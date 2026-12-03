@@ -1,0 +1,10 @@
+{
+  "scenes": ["scene1-v1.mp4", "scene2-v1.mp4", "endcard.mp4"],
+  "out_prefix": "ad-v1",
+  "overlay_seconds": 3,
+  "variants": {
+    "nohook": null,
+    "yellow": "ov_yellow.png",
+    "sticker": "ov_sticker.png"
+  }
+}

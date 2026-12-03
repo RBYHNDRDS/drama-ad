@@ -1,0 +1,38 @@
+{
+  "dir": "scene1",
+  "audio_dir": "audio/scene1",
+  "model": "seedance_2_5",
+  "aspect": "9:16",
+  "resolution": "720p",
+  "language": "English",
+  "scene": "a bright kitchen on a weekday morning, two friends talking across the counter while one of them sorts the laundry",
+  "light": "Soft daylight from the window on the left, all faces and mouths always clearly readable.",
+  "characters": {
+    "ANNA": "image 1: dark hair in a low bun, mustard cardigan",
+    "BEN": "image 2: short brown hair, grey hoodie"
+  },
+  "extra_rules": "Anna stands behind the counter on the left, Ben leans on the counter on the right, in the same positions in every shot.",
+  "lines": {
+    "1": {"who": "ANNA", "text": "Did you try the new thing?", "act": "looks up from the laundry, curious, with a small smile"},
+    "2": {"who": "BEN", "text": "I did. Honestly, it works.", "act": "shrugs, relaxed and a little surprised, looking at her"},
+    "3": {"who": "ANNA", "text": "Told you so.", "act": "grins and folds a towel, looking at him"}
+  },
+  "clips": [
+    {
+      "name": "A",
+      "lines": [1, 2],
+      "total": 9,
+      "lead": 0.5,
+      "images": ["refs/anna.png", "refs/ben.png", "refs/kitchen.png"],
+      "single": false
+    },
+    {
+      "name": "B",
+      "lines": [3],
+      "total": 5,
+      "lead": 0.4,
+      "images": ["refs/anna.png", "refs/ben.png", "refs/kitchen.png"],
+      "single": true
+    }
+  ]
+}

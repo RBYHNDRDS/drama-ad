@@ -1,0 +1,15 @@
+{
+  "fish": "audio/scene1",
+  "shift": {"2": 0.2, "3": -0.15},
+  "who": {"1": "A", "2": "B", "3": "A"},
+  "gains": {
+    "A": "volume=2dB",
+    "B": "highpass=f=110,equalizer=f=220:t=q:w=1:g=-3,volume=-4dB"
+  },
+  "txt": {
+    "1": ["Did you try", "the new thing?"],
+    "2": ["I did.", "Honestly, it works."],
+    "3": ["Told you so."]
+  },
+  "amb": "audio/room_tone.wav"
+}
