@@ -12,9 +12,19 @@ The procedure does not depend on one video model. The steps, rules and approvals
   </a>
 </p>
 
-<p align="center"><sub>Synthetic example, real workflow. Click the animation for the higher-quality MP4.</sub></p>
+<p align="center"><sub>Real workflow, with stills and clips from a finished ad. Click the animation for the higher-quality MP4.</sub></p>
 
 The walkthrough shows the order of work: every scene is planned and quoted first, the board is approved before any video is made, each clip is checked against the script, and the final edit is delivered once per hook, with and without subtitles.
+
+## What it makes
+
+<p align="center">
+  <a href="assets/example.mp4?raw=1">
+    <img src="assets/example.gif" alt="The first 15 seconds of a finished drama ad: a hook clip of a woman on the phone at a beach club, cutting straight into the opening scene on a boardwalk, with burned-in subtitles" width="300" />
+  </a>
+</p>
+
+<p align="center"><sub>The first 15 seconds of an ad made with this procedure: a hook clip, then the opening scene. Picture, voices and lipsync are generated. Click for the MP4 with sound.</sub></p>
 
 ## What is in here
 

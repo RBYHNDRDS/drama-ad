@@ -5,6 +5,7 @@ __pycache__/
 .env
 *.mp4
 !assets/demo.mp4
+!assets/example.mp4
 *.wav
 *.mp3
 *.png
