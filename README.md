@@ -21,7 +21,7 @@ The procedure does not depend on one video model. The steps, rules and approvals
 Copy or clone this folder into the skills directory of your agent, for example:
 
 ```bash
-git clone <this repository> ~/.claude/skills/drama-ad
+git clone https://github.com/RBYHNDRDS/drama-ad ~/.claude/skills/drama-ad
 ```
 
 Then ask the agent to make a drama ad, or point any LLM agent that can run shell commands at `SOP.md`.
